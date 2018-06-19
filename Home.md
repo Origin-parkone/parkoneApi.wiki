@@ -91,11 +91,11 @@ get?AccessKeyId=5746a0ad-xxxx-xxxx-xxxx-xxxxxxxxxxxx&SignatureMethod=HmacSHA256&
 
 ### 2.3查询委托单（分页）
 ### 2.3.1 请求格式
-1. URL	https://api.park.one/v1/trade/list
-1. 支持格式	JOSN
-1. HTTP请求方式	GET
-1. 是否签名验证	是
-1. 请求数限制	10秒内最多请求100次
+* URL	https://api.park.one/v1/trade/list
+* 支持格式	JOSN
+* HTTP请求方式	GET
+* 是否签名验证	是
+* 请求数限制	10秒内最多请求100次
 
 ### 2.3.2参数说明
 pageNo：页码（必填且类型为整型）
@@ -104,11 +104,11 @@ consignationStatus：委托单状态(值为空查询全部 1-委托中 2-未成�
 bizType：交易对，例如ETH_BTC
 
 ### 2.3.3正常返回结果
-status：状态(ok成功,error失败)
-errCode:错误代码	(见附录)
-errMsg:(错误信息)	
-ts:时间戳	
-data:数据对象	
+* status：状态(ok成功,error失败)
+* errCode:错误代码	(见附录)
+* errMsg:(错误信息)	
+* ts:时间戳	
+* data:数据对象	
 `{`
     `"status": "ok",`
     `"errCode": null,`
