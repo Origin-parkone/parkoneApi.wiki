@@ -7,7 +7,7 @@
 * 方法请求地址 即访问服务器地址：api.park.one后面跟上方法名，比如api.park.one/v1/trade/get。
 * API 访问密钥（AccessKeyId） 您申请的 APIKEY 中的AccessKey。
 * 签名方法（SignatureMethod） 用户计算签名的基于哈希的协议，此处使用 HmacSHA256。
-* 签名版本（SignatureVersion） 签名协议的版本，此处使用2。
+* 签名版本（SignatureVersion） 签名协议的版本，此处使用1。
 * 时间戳（Timestamp） 您发出请求的时间 (UTC 时区) (UTC 时区) (UTC 时区) 。在查询请求中包含此值有助于防止第三方截取您的请求。如：2017-05-11T16:22:06。再次强调是 (UTC 时区) 。
 * 必选和可选参数 每个方法都有一组用于定义 API 调用的必需参数和可选参数。可以在每个方法的说明中查看这些参数及其含义。 请一定注意：对于GET请求，每个方法自带的参数都需要进行签名运算； 对于POST请求，每个方法自带的参数不进行签名认证，即POST请求中需要进行签名运算的只有AccessKeyId、SignatureMethod、SignatureVersion、Timestamp四个参数，其它参数放在body中。
 * 签名 签名计算得出的值，用于确保签名有效和未被篡改。
