@@ -98,10 +98,10 @@ get?AccessKeyId=5746a0ad-xxxx-xxxx-xxxx-xxxxxxxxxxxx&SignatureMethod=HmacSHA256&
 * 请求数限制	10秒内最多请求100次
 
 ### 2.3.2参数说明
-pageNo：页码（必填且类型为整型）
-pageSize：每页的条数（必填且类型为整型）
-consignationStatus：委托单状态(值为空查询全部 1-委托中 2-未成交 3-部分成交 4-全部成交 5-已撤单)
-bizType：交易对，例如ETH_BTC
+* pageNo：页码（必填且类型为整型）
+* pageSize：每页的条数（必填且类型为整型）
+* consignationStatus：委托单状态(值为空查询全部 1-委托中 2-未成交 3-部分成交 4-全部成交 5-已撤单)
+* bizType：交易对，例如ETH_BTC
 
 ### 2.3.3正常返回结果
 * status：状态(ok成功,error失败)
