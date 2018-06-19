@@ -4,7 +4,7 @@
 除k线图接口以外所有接口都必须签名，签名规则完全参考火币网，api 签名规范详情如：
 [https://github.com/huobiapi/API_Docs/wiki/REST_authentication](https://github.com/huobiapi/API_Docs/wiki/REST_authentication)
 ### 1.2 签名参数说明
-参数名	必选	类型及范围	说明
+   参数名	必选	类型及范围	说明
 * AccessKeyId	true	String	
 * SignatureMethod	true	String	固定值为：HmacSHA256
 * SignatureVersion	true	String	固定值为：1
