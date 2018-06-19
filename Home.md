@@ -64,8 +64,8 @@ get?AccessKeyId=5746a0ad-xxxx-xxxx-xxxx-xxxxxxxxxxxx&SignatureMethod=HmacSHA256&
 ### 2.2.3正常返回结果
 * status：状态(ok成功,error失败)
 * errCode:错误代码见附录)
-* 	int	rrMsg:错误	long	息	
-* ts：时	Object	戳	
+* errMsg:错误信息	
+* ts：时间戳	
 * data：数据对象	
 `{`
   `"status": "ok",`
