@@ -226,13 +226,13 @@ consignationNo:委托单ID(必填)
 * 请求数限制	10秒内最多请求100次
 
 ### 2.7.2参数说明
-bizType：交易对，格式例如ETH_BTC(必填)
-consignationCount:委托价(必填)
+* bizType：交易对，格式例如ETH_BTC(必填)
+* consignationCount:委托价(必填)
 			
 			
 			
 
-2.7.3正常返回结果
+### 2.7.3正常返回结果
 * status:状态(ok成功,error失败)
 * errCode:错误代码	(见附录)
 * errMsg:错误信息	
