@@ -258,8 +258,8 @@ consignationNo:委托单ID(必填)
 * 请求数限制	10秒内最多请求100次
 
 ### 2.8.2参数说明
-bizType：交易对，格式例如ETH_BTC(必填)
-consignationCount：委托量(必填)
+* bizType：交易对，格式例如ETH_BTC(必填)
+* consignationCount：委托量(必填)
 			
 			
 			
@@ -404,11 +404,11 @@ consignationNo：委托单ID(必填)
 * 请求数限制	10秒内最多请求100次
 
 ### 2.12.2参数说明
-{}type}   1分钟：1m 5分钟：5m 15分钟：15m 30分钟：30m 60分钟：60m 日线：1d 周线：1w 月线：1mo
-{dataType} 历史：before(返回最近200条K线数据)
-当前：now (返回最近一条K线数据)
-{commodityCurrency}：交易对的商品币名称，例如BTC、ETH
-{moneyCurrency}：交易对的金钱币名称，例如BTC、ETH
+* {type}   1分钟：1m 5分钟：5m 15分钟：15m 30分钟：30m 60分钟：60m 日线：1d 周线：1w 月线：1mo
+* {dataType} 历史：before(返回最近200条K线数据)
+* 当前：now (返回最近一条K线数据)
+* {commodityCurrency}：交易对的商品币名称，例如BTC、ETH
+* {moneyCurrency}：交易对的金钱币名称，例如BTC、ETH
 			
 
 ### 2.12.3正常返回结果
