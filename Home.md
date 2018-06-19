@@ -5,12 +5,12 @@
 [https://github.com/huobiapi/API_Docs/wiki/REST_authentication](https://github.com/huobiapi/API_Docs/wiki/REST_authentication)
 ### 1.2 签名参数说明
 参数名	必选	类型及范围	说明
-AccessKeyId	true	String	
-SignatureMethod	true	String	固定值为：HmacSHA256
-SignatureVersion	true	String	固定值为：1
-Timestamp	true	String	UTC时间
-Signatrue	true	String	
-1.3 签名示例
+* 1. 1. AccessKeyId	true	String	
+* 1. 1. SignatureMethod	true	String	固定值为：HmacSHA256
+* 1. 1. SignatureVersion	true	String	固定值为：1
+* 1. 1. Timestamp	true	String	UTC时间
+* 1. 1. Signatrue	true	String	
+### 1.3 签名示例
 调用
 http:// api.park.one
 /v1/trade/get?consignationNo=1291092968308080640接口为示例：
